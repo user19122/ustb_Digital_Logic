@@ -1,9 +1,0 @@
-Vivado Simulator 2018.3
-Time resolution is 1 ps
-Time=0: fs_bus=0000, rx=0, ry=0, rx_val=00, ry_val=00, ds_bus=0000000
-Time=10000: fs_bus=1216, rx=1, ry=2, rx_val=aa, ry_val=bb, ds_bus=812aabb
-Time=20000: fs_bus=3423, rx=0, ry=3, rx_val=11, ry_val=22, ds_bus=4341122
-Time=30000: fs_bus=5639, rx=2, ry=1, rx_val=33, ry_val=44, ds_bus=2563344
-Time=40000: fs_bus=784c, rx=3, ry=0, rx_val=55, ry_val=66, ds_bus=1785566
-Time=50000: fs_bus=9af6, rx=1, ry=2, rx_val=77, ry_val=88, ds_bus=09a7788
-$finish called at time : 60 ns : File "F:/lab3_3_1/id_tb.v" Line 48

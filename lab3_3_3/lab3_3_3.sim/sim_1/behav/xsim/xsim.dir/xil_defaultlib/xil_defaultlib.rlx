@@ -1,9 +1,0 @@
-0.6
-2018.3
-Dec  7 2018
-00:33:28
-F:/lab3_3_3/add1.v,1761146110,verilog,,F:/lab3_3_3/csadder32.v,,add1,,,,,,,,
-F:/lab3_3_3/add32_tb.v,1761146776,verilog,,,,add32_tb,,,,,,,,
-F:/lab3_3_3/csadder32.v,1761147364,verilog,,F:/lab3_3_3/rcadder32.v,,csadd32,,,,,,,,
-F:/lab3_3_3/lab3_3_3.sim/sim_1/behav/xsim/glbl.v,1544155481,verilog,,,,glbl,,,,,,,,
-F:/lab3_3_3/rcadder32.v,1761146312,verilog,,F:/lab3_3_3/add32_tb.v,,rcadd32,,,,,,,,

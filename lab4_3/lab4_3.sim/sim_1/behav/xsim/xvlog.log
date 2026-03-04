@@ -1,4 +1,0 @@
-INFO: [VRFC 10-2263] Analyzing Verilog file "F:/lab4_3/lock.v" into library xil_defaultlib
-INFO: [VRFC 10-311] analyzing module lock
-INFO: [VRFC 10-2263] Analyzing Verilog file "F:/lab4_3/lock_tb.v" into library xil_defaultlib
-INFO: [VRFC 10-311] analyzing module lock_tb

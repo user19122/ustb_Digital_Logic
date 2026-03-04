@@ -1,7 +1,0 @@
-Running: xsim.dir/alarm_system_tb_behav/xsimk.exe -simmode gui -wdb alarm_system_tb_behav.wdb -simrunnum 0 -socket 50895
-Design successfully loaded
-Design Loading Memory Usage: 7880 KB (Peak: 7880 KB)
-Design Loading CPU Usage: 46 ms
-Simulation completed
-Simulation Memory Usage: 16920 KB (Peak: 16920 KB)
-Simulation CPU Usage: 42718 ms

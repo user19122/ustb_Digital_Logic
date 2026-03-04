@@ -1,6 +1,0 @@
-INFO: [VRFC 10-2263] Analyzing Verilog file "F:/lab3_3_1/id.v" into library xil_defaultlib
-INFO: [VRFC 10-311] analyzing module id
-INFO: [VRFC 10-2263] Analyzing Verilog file "F:/lab3_3_1/id_tb.v" into library xil_defaultlib
-INFO: [VRFC 10-311] analyzing module id_tb
-INFO: [VRFC 10-2263] Analyzing Verilog file "F:/lab3_3_1/lab3_3_1.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
-INFO: [VRFC 10-311] analyzing module glbl

@@ -1,9 +1,0 @@
-0.6
-2018.3
-Dec  7 2018
-00:33:28
-D:/twoand/fulladd.v,1760248180,verilog,,D:/twoand/halfadd.v,,FullAdder,,,,,,,,
-D:/twoand/halfadd.v,1760248117,verilog,,D:/twoand/twobitteradder.v,,HalfAdder,,,,,,,,
-D:/twoand/twoand.sim/sim_1/behav/xsim/glbl.v,1544155481,verilog,,,,glbl,,,,,,,,
-D:/twoand/twobitteradd.v,1760247956,verilog,,,,adder_tb,,,,,,,,
-D:/twoand/twobitteradder.v,1760248280,verilog,,D:/twoand/twobitteradd.v,,TwoBitAdder,,,,,,,,

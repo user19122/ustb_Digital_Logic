@@ -1,4 +1,0 @@
-Running: xsim.dir/flash_led_top_tb_behav/xsimk.exe -simmode gui -wdb flash_led_top_tb_behav.wdb -simrunnum 0 -socket 53461
-Design successfully loaded
-Design Loading Memory Usage: 7864 KB (Peak: 7864 KB)
-Design Loading CPU Usage: 15 ms
