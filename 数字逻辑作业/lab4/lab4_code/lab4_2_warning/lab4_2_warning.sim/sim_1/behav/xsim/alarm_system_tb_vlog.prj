@@ -1,0 +1,14 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../alarm_controller.v" \
+"../../../../alarm_system.v" \
+"../../../../blink_controller.v" \
+"../../../../debounce.v" \
+"../../../../display_controller.v" \
+"../../../../alarm_system_tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

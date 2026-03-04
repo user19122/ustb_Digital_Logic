@@ -1,0 +1,6 @@
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+Test 1: A=01, B=01, Cin=0 -> Cout=0, Sum=10
+Test 2: A=11, B=11, Cin=0 -> Cout=1, Sum=10
+Test 3: A=11, B=01, Cin=1 -> Cout=1, Sum=01
+Test 4: A=00, B=00, Cin=1 -> Cout=0, Sum=01

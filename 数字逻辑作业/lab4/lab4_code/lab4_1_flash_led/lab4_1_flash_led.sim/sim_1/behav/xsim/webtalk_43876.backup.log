@@ -1,0 +1,13 @@
+#-----------------------------------------------------------
+# Webtalk v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Wed Nov  5 22:09:56 2025
+# Process ID: 43876
+# Current directory: F:/lab4_1_flash_led/lab4_1_flash_led.sim/sim_1/behav/xsim
+# Command line: wbtcv.exe -mode batch -source F:/lab4_1_flash_led/lab4_1_flash_led.sim/sim_1/behav/xsim/xsim.dir/flash_led_top_tb_behav/webtalk/xsim_webtalk.tcl -notrace
+# Log file: F:/lab4_1_flash_led/lab4_1_flash_led.sim/sim_1/behav/xsim/webtalk.log
+# Journal file: F:/lab4_1_flash_led/lab4_1_flash_led.sim/sim_1/behav/xsim\webtalk.jou
+#-----------------------------------------------------------
+source F:/lab4_1_flash_led/lab4_1_flash_led.sim/sim_1/behav/xsim/xsim.dir/flash_led_top_tb_behav/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Wed Nov  5 22:09:58 2025...

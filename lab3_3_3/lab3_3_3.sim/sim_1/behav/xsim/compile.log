@@ -1,0 +1,8 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "F:/lab3_3_3/add1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module add1
+INFO: [VRFC 10-2263] Analyzing Verilog file "F:/lab3_3_3/csadder32.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module csadd32
+INFO: [VRFC 10-2263] Analyzing Verilog file "F:/lab3_3_3/rcadder32.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module rcadd32
+INFO: [VRFC 10-2263] Analyzing Verilog file "F:/lab3_3_3/add32_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module add32_tb

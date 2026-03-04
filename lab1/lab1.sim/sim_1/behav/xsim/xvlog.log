@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/lab1/segmsg.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module segMsg
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/lab1/segmsg_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module segMsg_tb

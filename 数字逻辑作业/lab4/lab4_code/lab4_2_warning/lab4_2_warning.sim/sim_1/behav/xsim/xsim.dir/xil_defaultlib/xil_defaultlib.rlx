@@ -1,0 +1,11 @@
+0.6
+2018.3
+Dec  7 2018
+00:33:28
+F:/lab4_2_warning/alarm_controller.v,1762396349,verilog,,F:/lab4_2_warning/alarm_system.v,,alarm_controller,,,,,,,,
+F:/lab4_2_warning/alarm_system.v,1762396351,verilog,,F:/lab4_2_warning/blink_controller.v,,alarm_system,,,,,,,,
+F:/lab4_2_warning/alarm_system_tb.v,1762362284,verilog,,,,alarm_system_tb,,,,,,,,
+F:/lab4_2_warning/blink_controller.v,1762361340,verilog,,F:/lab4_2_warning/debounce.v,,blink_controller,,,,,,,,
+F:/lab4_2_warning/debounce.v,1762361342,verilog,,F:/lab4_2_warning/display_controller.v,,debounce,,,,,,,,
+F:/lab4_2_warning/display_controller.v,1762363941,verilog,,F:/lab4_2_warning/alarm_system_tb.v,,display_controller,,,,,,,,
+F:/lab4_2_warning/lab4_2_warning.sim/sim_1/behav/xsim/glbl.v,1544155481,verilog,,,,glbl,,,,,,,,

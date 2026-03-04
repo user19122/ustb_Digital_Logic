@@ -1,0 +1,319 @@
+/*
+
+Xilinx Vivado v2018.3 (64-bit) [Major: 2018, Minor: 3]
+SW Build: 2405991 on Thu Dec  6 23:38:27 MST 2018
+IP Build: 2404404 on Fri Dec  7 01:43:56 MST 2018
+
+Process ID (PID): 31936
+License: Customer
+
+Current time: 	Sun Nov 09 21:16:15 CST 2025
+Time zone: 	China Standard Time (Asia/Shanghai)
+
+OS: Windows 10
+OS Version: 10.0
+OS Architecture: amd64
+Available processors (cores): 16
+
+Screen size: 2880x1800
+Screen resolution (DPI): 192
+Available screens: 1
+Available disk space: 316 GB
+Default font: family=Dialog,name=Dialog,style=plain,size=24
+
+Java version: 	9.0.4 64-bit
+Java home: 	D:/tools/Xilinx_Vivado_SDK/Vivado/2018.3/tps/win64/jre9.0.4
+Java executable location: 	D:/tools/Xilinx_Vivado_SDK/Vivado/2018.3/tps/win64/jre9.0.4/bin/java.exe
+Java initial memory (-Xms): 	128 MB
+Java maximum memory (-Xmx):	 3 GB
+
+
+User name: 	21587
+User home directory: C:/Users/21587
+User working directory: F:/lab4_3
+User country: 	CN
+User language: 	zh
+User locale: 	zh_CN
+
+RDI_BASEROOT: D:/tools/Xilinx_Vivado_SDK/Vivado
+HDI_APPROOT: D:/tools/Xilinx_Vivado_SDK/Vivado/2018.3
+RDI_DATADIR: D:/tools/Xilinx_Vivado_SDK/Vivado/2018.3/data
+RDI_BINDIR: D:/tools/Xilinx_Vivado_SDK/Vivado/2018.3/bin
+
+Vivado preferences file location: C:/Users/21587/AppData/Roaming/Xilinx/Vivado/2018.3/vivado.xml
+Vivado preferences directory: C:/Users/21587/AppData/Roaming/Xilinx/Vivado/2018.3/
+Vivado layouts directory: C:/Users/21587/AppData/Roaming/Xilinx/Vivado/2018.3/layouts
+PlanAhead jar file location: 	D:/tools/Xilinx_Vivado_SDK/Vivado/2018.3/lib/classes/planAhead.jar
+Vivado log file location: 	F:/lab4_3/vivado.log
+Vivado journal file location: 	F:/lab4_3/vivado.jou
+Engine tmp dir: 	F:/lab4_3/.Xil/Vivado-31936-chunfeng
+
+Xilinx Environment Variables
+----------------------------
+XILINX: D:/tools/Xilinx_Vivado_SDK/Vivado/2018.3/ids_lite/ISE
+XILINX_DSP: D:/tools/Xilinx_Vivado_SDK/Vivado/2018.3/ids_lite/ISE
+XILINX_PLANAHEAD: D:/tools/Xilinx_Vivado_SDK/Vivado/2018.3
+XILINX_SDK: D:/tools/Xilinx_Vivado_SDK/SDK/2018.3
+XILINX_VIVADO: D:/tools/Xilinx_Vivado_SDK/Vivado/2018.3
+XILINX_VIVADO_HLS: D:/tools/Xilinx_Vivado_SDK/Vivado/2018.3
+
+
+GUI allocated memory:	154 MB
+GUI max memory:		3,072 MB
+Engine allocated memory: 651 MB
+
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+*/
+
+// TclEventType: START_GUI
+// Tcl Message: start_gui 
+// TclEventType: PROJECT_OPEN_DIALOG
+// Opening Vivado Project: F:\lab4_3\lab4_3.xpr. Version: Vivado v2018.3 
+// bx (cp):  Open Project : addNotify
+// TclEventType: DEBUG_PROBE_SET_CHANGE
+// Tcl Message: open_project F:/lab4_3/lab4_3.xpr 
+// TclEventType: MSGMGR_MOVEMSG
+// TclEventType: FILE_SET_NEW
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_CURRENT
+// TclEventType: PROJECT_DASHBOARD_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_NEW
+// Tcl Message: open_project F:/lab4_3/lab4_3.xpr 
+// Tcl Message: Scanning sources... Finished scanning sources 
+// Tcl Message: INFO: [IP_Flow 19-234] Refreshing IP repositories INFO: [IP_Flow 19-1704] No user IP repositories specified 
+// Tcl Message: INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/tools/Xilinx_Vivado_SDK/Vivado/2018.3/data/ip'. 
+// TclEventType: PROJECT_NEW
+// [GUI Memory]: 99 MB (+101458kb) [00:00:11]
+// [Engine Memory]: 704 MB (+587151kb) [00:00:11]
+// [GUI Memory]: 111 MB (+6789kb) [00:00:11]
+// [GUI Memory]: 117 MB (+877kb) [00:00:12]
+// [GUI Memory]: 130 MB (+7472kb) [00:00:13]
+// WARNING: HEventQueue.dispatchEvent() is taking  3310 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 741 MB. GUI used memory: 67 MB. Current time: 11/9/25, 9:16:20 PM CST
+// Tcl Message: open_project: Time (s): cpu = 00:00:15 ; elapsed = 00:00:06 . Memory (MB): peak = 765.480 ; gain = 114.109 
+// Project name: lab4_3; location: F:/lab4_3; part: xc7a35tcsg324-1
+// [Engine Memory]: 741 MB (+1745kb) [00:00:14]
+dismissDialog("Open Project"); // bx (cp)
+// Tcl Message: update_compile_order -fileset sources_1 
+// PAPropertyPanels.initPanels (lock.v) elapsed time: 0.2s
+// Elapsed time: 61 seconds
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, lock (lock.v)]", 1, false); // B (D, cp)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, lock (lock.v)]", 1, false, false, false, false, false, true); // B (D, cp) - Double Click
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, lock (lock.v)]", 1, false); // B (D, cp)
+selectCodeEditor("lock.v", 706, 454); // cl (w, cp)
+selectCodeEditor("lock.v", 475, 152); // cl (w, cp)
+selectCodeEditor("lock.v", 331, 205); // cl (w, cp)
+selectCodeEditor("lock.v", 753, 155); // cl (w, cp)
+selectCodeEditor("lock.v", 1036, 52); // cl (w, cp)
+selectCodeEditor("lock.v", 605, 370); // cl (w, cp)
+selectCodeEditor("lock.v", 593, 272); // cl (w, cp)
+selectCodeEditor("lock.v", 506, 181); // cl (w, cp)
+selectCodeEditor("lock.v", 320, 392); // cl (w, cp)
+selectCodeEditor("lock.v", 315, 395); // cl (w, cp)
+selectCodeEditor("lock.v", 310, 418); // cl (w, cp)
+selectCodeEditor("lock.v", 306, 191); // cl (w, cp)
+selectCodeEditor("lock.v", 255, 323); // cl (w, cp)
+selectCodeEditor("lock.v", 251, 319); // cl (w, cp)
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// [Engine Memory]: 782 MB (+4246kb) [00:02:00]
+typeControlKey((HResource) null, "lock.v", 'c'); // cl (w, cp)
+// Elapsed time: 17 seconds
+selectCodeEditor("lock.v", 381, 346); // cl (w, cp)
+selectCodeEditor("lock.v", 0, 18); // cl (w, cp)
+typeControlKey((HResource) null, "lock.v", 'c'); // cl (w, cp)
+// Elapsed time: 29 seconds
+selectCodeEditor("lock.v", 199, 501); // cl (w, cp)
+selectCodeEditor("lock.v", 46, 518, false, false, false, true, false); // cl (w, cp) - Popup Trigger
+selectCodeEditor("lock.v", 35, 524); // cl (w, cp)
+selectCodeEditor("lock.v", 39, 523); // cl (w, cp)
+typeControlKey((HResource) null, "lock.v", 'c'); // cl (w, cp)
+// Elapsed time: 65 seconds
+selectCodeEditor("lock.v", 367, 462); // cl (w, cp)
+selectCodeEditor("lock.v", 31, 197); // cl (w, cp)
+typeControlKey((HResource) null, "lock.v", 'c'); // cl (w, cp)
+// Elapsed time: 22 seconds
+selectCodeEditor("lock.v", 42, 390); // cl (w, cp)
+typeControlKey((HResource) null, "lock.v", 'c'); // cl (w, cp)
+// Elapsed time: 38 seconds
+selectCodeEditor("lock.v", 486, 389); // cl (w, cp)
+selectCodeEditor("lock.v", 469, 411); // cl (w, cp)
+// Elapsed time: 60 seconds
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Simulation, Run Simulation]", 10, false); // u (Q, cp)
+selectMenuItem(PAResourceCommand.PACommandNames_SIMULATION_RUN_BEHAVIORAL, "Run Behavioral Simulation"); // af (al, cp)
+// Run Command: PAResourceCommand.PACommandNames_SIMULATION_RUN_BEHAVIORAL
+// e (cp):  Run Simulation : addNotify
+// TclEventType: LAUNCH_SIM
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+// Tcl Message: launch_simulation 
+// Tcl Message: INFO: [Vivado 12-5682] Launching behavioral simulation in 'F:/lab4_3/lab4_3.sim/sim_1/behav/xsim' INFO: [SIM-utils-51] Simulation object is 'sim_1' INFO: [SIM-utils-54] Inspecting design source files for 'lock_tb' in fileset 'sim_1'... INFO: [USF-XSim-97] Finding global include files... INFO: [USF-XSim-98] Fetching design files from 'sim_1'... INFO: [USF-XSim-2] XSim::Compile design 
+// HMemoryUtils.trashcanNow. Engine heap size: 792 MB. GUI used memory: 75 MB. Current time: 11/9/25, 9:22:38 PM CST
+// Tcl Message: INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'F:/lab4_3/lab4_3.sim/sim_1/behav/xsim' 
+// Tcl Message: "xvlog --incr --relax -prj lock_tb_vlog.prj" 
+// TclEventType: LAUNCH_SIM_LOG
+// Tcl Message: INFO: [VRFC 10-2263] Analyzing Verilog file "F:/lab4_3/lock.v" into library xil_defaultlib INFO: [VRFC 10-311] analyzing module lock INFO: [VRFC 10-2263] Analyzing Verilog file "F:/lab4_3/lock_tb.v" into library xil_defaultlib INFO: [VRFC 10-311] analyzing module lock_tb 
+// Tcl Message: INFO: [USF-XSim-69] 'compile' step finished in '2' seconds INFO: [USF-XSim-3] XSim::Elaborate design INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'F:/lab4_3/lab4_3.sim/sim_1/behav/xsim' 
+// Tcl Message:  ****** Webtalk v2018.3 (64-bit)   **** SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018   **** IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018     ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.  source F:/lab4_3/lab4_3.sim/sim_1/behav/xsim/xsim.dir/lock_tb_behav/webtalk/xsim_webtalk.tcl -notrace 
+// TclEventType: LAUNCH_SIM
+// TclEventType: LOAD_FEATURE
+// Tcl Message: INFO: [Common 17-206] Exiting Webtalk at Sun Nov  9 21:22:45 2025... 
+// Tcl Message: run_program: Time (s): cpu = 00:00:01 ; elapsed = 00:00:06 . Memory (MB): peak = 813.785 ; gain = 0.000 
+// Tcl Message: INFO: [USF-XSim-69] 'elaborate' step finished in '6' seconds INFO: [USF-XSim-4] XSim::Simulate design INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'F:/lab4_3/lab4_3.sim/sim_1/behav/xsim' INFO: [USF-XSim-98] *** Running xsim 
+// Tcl Message:    with args "lock_tb_behav -key {Behavioral:sim_1:Functional:lock_tb} -tclbatch {lock_tb.tcl} -log {simulate.log}" 
+// Tcl Message: INFO: [USF-XSim-8] Loading simulator feature 
+// Tcl Message: Vivado Simulator 2018.3 
+// TclEventType: SIMULATION_CREATE_SIMULATION_OBJECT
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// WARNING: HEventQueue.dispatchEvent() is taking  1076 ms.
+// Tcl Message: Time resolution is 1 ps 
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// Elapsed time: 11 seconds
+closeView(PAResourceOtoP.PAViews_PROJECT_SUMMARY, "Project Summary"); // v
+// TclEventType: WAVEFORM_UPDATE_TITLE
+// TclEventType: WAVEFORM_OPEN_WCFG
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: WAVEFORM_OPEN_WCFG
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// Waveform: addNotify
+// TclEventType: WAVEFORM_MODEL_EVENT
+// Tcl Message: source lock_tb.tcl 
+// Tcl Message: # set curr_wave [current_wave_config] # if { [string length $curr_wave] == 0 } { #   if { [llength [get_objects]] > 0} { #     add_wave / #     set_property needs_save false [current_wave_config] #   } else { #      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console." #   } # } 
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: WAVEFORM_UPDATE_TITLE
+// HMemoryUtils.trashcanNow. Engine heap size: 798 MB. GUI used memory: 86 MB. Current time: 11/9/25, 9:22:49 PM CST
+// TclEventType: WAVEFORM_UPDATE_TITLE
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// TclEventType: SIMULATION_CLEAR_CURRENT_LINE
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: SIMULATION_UPDATE_LATEST_TIME
+// TclEventType: SIMULATION_OBJECT_TREE_RESTORED
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: SIMULATION_UPDATE_LATEST_TIME
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: SIMULATION_CURRENT_SCOPE_CHANGED
+// TclEventType: SIMULATION_CURRENT_STACK_CHANGED
+// TclEventType: SIMULATION_UPDATE_STACK_FRAMES
+// TclEventType: SIMULATION_CURRENT_STACK_FRAME_CHANGED
+// TclEventType: SIMULATION_UPDATE_LOCALS
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// Tcl Message: # run 1000ns 
+// Tcl Message: INFO: [USF-XSim-96] XSim completed. Design snapshot 'lock_tb_behav' loaded. INFO: [USF-XSim-97] XSim simulation ran for 1000ns 
+// Tcl Message: launch_simulation: Time (s): cpu = 00:00:10 ; elapsed = 00:00:12 . Memory (MB): peak = 825.051 ; gain = 11.266 
+// 'd' command handler elapsed time: 12 seconds
+dismissDialog("Run Simulation"); // e (cp)
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+maximizeView(PAResourceOtoP.PAViews_BASE_WORKSPACE, "BaseWorkspace"); // O (aF, cp)
+// HMemoryUtils.trashcanNow. Engine heap size: 816 MB. GUI used memory: 88 MB. Current time: 11/9/25, 9:22:53 PM CST
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 816 MB. GUI used memory: 88 MB. Current time: 11/9/25, 9:22:54 PM CST
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 816 MB. GUI used memory: 88 MB. Current time: 11/9/25, 9:22:54 PM CST
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 816 MB. GUI used memory: 88 MB. Current time: 11/9/25, 9:22:54 PM CST
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 816 MB. GUI used memory: 88 MB. Current time: 11/9/25, 9:22:55 PM CST
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 816 MB. GUI used memory: 88 MB. Current time: 11/9/25, 9:22:55 PM CST
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 816 MB. GUI used memory: 89 MB. Current time: 11/9/25, 9:22:55 PM CST
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 816 MB. GUI used memory: 88 MB. Current time: 11/9/25, 9:22:55 PM CST
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 816 MB. GUI used memory: 88 MB. Current time: 11/9/25, 9:22:56 PM CST
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+selectButton(PAResourceCommand.PACommandNames_SIMULATION_LIVE_RUN_ALL, "simulation_live_run_all"); // B (f, cp)
+// Run Command: PAResourceCommand.PACommandNames_SIMULATION_LIVE_RUN_ALL
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// TclEventType: SIMULATION_CLEAR_CURRENT_LINE
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// TclEventType: SIMULATION_UPDATE_LATEST_TIME
+// TclEventType: SIMULATION_OBJECT_TREE_RESTORED
+// HMemoryUtils.trashcanNow. Engine heap size: 816 MB. GUI used memory: 88 MB. Current time: 11/9/25, 9:22:58 PM CST
+// TclEventType: SIMULATION_OBJECT_TREE_RESTORED
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: SIMULATION_UPDATE_LATEST_TIME
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: SIMULATION_CURRENT_SCOPE_CHANGED
+// TclEventType: SIMULATION_CURRENT_STACK_CHANGED
+// TclEventType: SIMULATION_UPDATE_STACK_FRAMES
+// TclEventType: SIMULATION_CURRENT_STACK_FRAME_CHANGED
+// TclEventType: SIMULATION_UPDATE_LOCALS
+// TclEventType: SIMULATION_UPDATE_OBJECT_TREE
+// TclEventType: SIMULATION_STOPPED
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// Tcl Message: run all 
+// Tcl Message: $finish called at time : 1980 ns : File "F:/lab4_3/lock_tb.v" Line 95 
+// [GUI Memory]: 143 MB (+6585kb) [00:06:52]
+// TclEventType: SIMULATION_UPDATE_SIMULATION_STATE
+// TclEventType: WAVEFORM_MODEL_EVENT
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// TclEventType: WAVEFORM_MODEL_EVENT
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "Untitled 1", 1); // k (j, cp)
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 816 MB. GUI used memory: 88 MB. Current time: 11/9/25, 9:23:05 PM CST
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 816 MB. GUI used memory: 88 MB. Current time: 11/9/25, 9:23:05 PM CST
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 816 MB. GUI used memory: 109 MB. Current time: 11/9/25, 9:23:05 PM CST
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 816 MB. GUI used memory: 88 MB. Current time: 11/9/25, 9:23:05 PM CST
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 816 MB. GUI used memory: 88 MB. Current time: 11/9/25, 9:23:05 PM CST
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 816 MB. GUI used memory: 88 MB. Current time: 11/9/25, 9:23:06 PM CST
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// HMemoryUtils.trashcanNow. Engine heap size: 816 MB. GUI used memory: 88 MB. Current time: 11/9/25, 9:23:06 PM CST
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+selectButton(RDIResource.GraphicalView_ZOOM_OUT, "Waveform Viewer_zoom_out"); // B (f, cp)
+// TclEventType: WAVEFORM_UPDATE_COMMANDS
+// HMemoryUtils.trashcanNow. Engine heap size: 816 MB. GUI used memory: 88 MB. Current time: 11/9/25, 9:23:09 PM CST
+selectButton(RDIResource.GraphicalView_ZOOM_FIT, "Waveform Viewer_zoom_fit"); // B (f, cp)
+// TclEventType: WAVEFORM_UPDATE_WAVEFORM
+// Elapsed time: 83 seconds
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "lock_tb.v", 2); // k (j, cp)
+// [Engine Memory]: 829 MB (+7954kb) [00:08:27]
+selectCodeEditor("lock_tb.v", 357, 178); // cl (w, cp)
+typeControlKey((HResource) null, "lock_tb.v", 'c'); // cl (w, cp)
+selectCodeEditor("lock_tb.v", 502, 653); // cl (w, cp)
+// HMemoryUtils.trashcanNow. Engine heap size: 847 MB. GUI used memory: 88 MB. Current time: 11/9/25, 9:24:38 PM CST
+selectCodeEditor("lock_tb.v", 520, 488); // cl (w, cp)
+selectCodeEditor("lock_tb.v", 552, 438); // cl (w, cp)
+selectCodeEditor("lock_tb.v", 562, 649); // cl (w, cp)
+selectCodeEditor("lock_tb.v", 531, 638); // cl (w, cp)
+selectCodeEditor("lock_tb.v", 557, 903); // cl (w, cp)
+selectCodeEditor("lock_tb.v", 555, 665); // cl (w, cp)
+selectCodeEditor("lock_tb.v", 572, 931); // cl (w, cp)
+selectCodeEditor("lock_tb.v", 572, 944); // cl (w, cp)
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE

@@ -1,0 +1,8 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "F:/lab4_1_flash_led/counter.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module counter
+INFO: [VRFC 10-2263] Analyzing Verilog file "F:/lab4_1_flash_led/flash_led_ctl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module flash_led_ctl
+INFO: [VRFC 10-2263] Analyzing Verilog file "F:/lab4_1_flash_led/flash_led_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module flash_led_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "F:/lab4_1_flash_led/flash_led_top_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module flash_led_top_tb

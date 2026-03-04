@@ -1,0 +1,9 @@
+0.6
+2018.3
+Dec  7 2018
+00:33:28
+F:/lab4_1_flash_led/counter.v,1762358281,verilog,,F:/lab4_1_flash_led/flash_led_ctl.v,,counter,,,,,,,,
+F:/lab4_1_flash_led/flash_led_ctl.v,1762354053,verilog,,F:/lab4_1_flash_led/flash_led_top.v,,flash_led_ctl,,,,,,,,
+F:/lab4_1_flash_led/flash_led_top.v,1762351774,verilog,,F:/lab4_1_flash_led/flash_led_top_tb.v,,flash_led_top,,,,,,,,
+F:/lab4_1_flash_led/flash_led_top_tb.v,1762351775,verilog,,,,flash_led_top_tb,,,,,,,,
+F:/lab4_1_flash_led/lab4_1_flash_led.sim/sim_1/behav/xsim/glbl.v,1544155481,verilog,,,,glbl,,,,,,,,

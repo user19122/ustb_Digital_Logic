@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "F:/lab5_2/breathled.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module breathing_led
+INFO: [VRFC 10-2263] Analyzing Verilog file "F:/lab5_2/lab5_2.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
